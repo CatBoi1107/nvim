@@ -15,6 +15,8 @@ vim.opt.shiftwidth = 4
 
 vim.opt.linebreak = true
 
+vim.opt.so=15
+
 
 require("config.lazy")
 require("mappings")
