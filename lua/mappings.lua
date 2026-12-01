@@ -78,3 +78,11 @@ vim.api.nvim_create_autocmd({ 'FileType', 'BufEnter' }, {
     vim.keymap.set('n', '<leader>rc', ':LivePreview start<CR>', { desc = 'Show Live Preview', buffer = true })
   end,
 })
+
+
+vim.api.nvim_create_autocmd({ 'FileType', 'BufEnter' }, {
+  pattern = {'xml', 'yaml', 'json', 'toml'},
+  callback = function()
+    vim.keymap.set('n', '<leader>v', ':Videre<CR>', { desc = 'Show Tree View', buffer = true })
+  end,
+})
